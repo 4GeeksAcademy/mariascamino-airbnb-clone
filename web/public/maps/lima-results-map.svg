@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1800" viewBox="0 0 1200 1800" role="img" aria-label="Mapa de resultados en Lima">
+  <rect width="1200" height="1800" fill="#e9e8e3"/>
+  <path d="M0 980 C220 860, 340 880, 480 1010 C640 1150, 760 1380, 900 1560 L0 1800 Z" fill="#a9cfde"/>
+
+  <g stroke="#ffffff" stroke-width="30" fill="none" opacity="0.95">
+    <path d="M100 260 L1120 460"/>
+    <path d="M180 520 L980 700"/>
+    <path d="M70 760 L1130 980"/>
+    <path d="M140 1040 L1080 1220"/>
+    <path d="M220 1320 L1090 1500"/>
+    <path d="M240 120 L360 1680"/>
+    <path d="M500 80 L620 1760"/>
+    <path d="M820 120 L940 1730"/>
+  </g>
+
+  <g stroke="#d8d8d2" stroke-width="12" fill="none">
+    <path d="M120 300 L1100 500"/>
+    <path d="M180 560 L1040 760"/>
+    <path d="M100 820 L1120 1040"/>
+    <path d="M180 1080 L1080 1260"/>
+    <path d="M250 1360 L1120 1560"/>
+    <path d="M300 140 L420 1700"/>
+    <path d="M560 100 L680 1760"/>
+    <path d="M860 130 L980 1730"/>
+  </g>
+
+  <g fill="#a7d58a" opacity="0.8">
+    <ellipse cx="880" cy="260" rx="110" ry="72"/>
+    <ellipse cx="780" cy="460" rx="96" ry="58"/>
+    <ellipse cx="970" cy="860" rx="130" ry="78"/>
+    <ellipse cx="680" cy="1220" rx="96" ry="60"/>
+  </g>
+
+  <g fill="#7f7f7f" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="600">
+    <text x="410" y="880">Miraflores</text>
+    <text x="720" y="1120">Santiago de Surco</text>
+    <text x="330" y="1300">San Isidro</text>
+    <text x="220" y="1010">Barranco</text>
+  </g>
+
+  <g>
+    <rect x="580" y="760" width="162" height="72" rx="36" fill="white" stroke="#cfcfcf" stroke-width="4"/>
+    <text x="616" y="808" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#25272a">S/ 86</text>
+
+    <rect x="430" y="980" width="178" height="72" rx="36" fill="white" stroke="#cfcfcf" stroke-width="4"/>
+    <text x="468" y="1028" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#25272a">S/ 117</text>
+
+    <rect x="670" y="1030" width="178" height="72" rx="36" fill="white" stroke="#cfcfcf" stroke-width="4"/>
+    <text x="706" y="1078" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#25272a">S/ 140</text>
+
+    <rect x="790" y="1240" width="178" height="72" rx="36" fill="white" stroke="#cfcfcf" stroke-width="4"/>
+    <text x="826" y="1288" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#25272a">S/ 176</text>
+
+    <rect x="290" y="1160" width="178" height="72" rx="36" fill="white" stroke="#cfcfcf" stroke-width="4"/>
+    <text x="326" y="1208" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#25272a">S/ 135</text>
+  </g>
+
+  <g transform="translate(620 905)">
+    <circle r="46" fill="#202124"/>
+    <path d="M-15 8 V-8 L0 -18 L15 -8 V8 H6 V-2 H-6 V8 Z" fill="white"/>
+  </g>
+</svg>

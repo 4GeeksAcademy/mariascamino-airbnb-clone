@@ -1,0 +1,28 @@
+project:
+  name: "airbnb-ui-clone"
+  framework: "Next.js"
+  version: "16"
+  router: "App Router"
+  styling: "Tailwind CSS"
+  language: "TypeScript"
+
+development:
+  viewport_target: "375px (Mobile-first)"
+  desktop_breakpoint: "768px"
+  prohibited_libraries:
+    - "shadcn/ui"
+    - "Material UI (MUI)"
+    - "Ant Design"
+    - "Chakra UI"
+    - "Redux / Zustand / Jotai (Component-level state hooks only)"
+
+routing_structure:
+  home_page: "/"
+  catalog_page: "/catalog"
+  room_detail_page: "/rooms/[id]"
+
+workflow_rules:
+  vision_prompting: true
+  context_file_required: true
+  real_time_search: true
+  no_full_page_reloads: true
